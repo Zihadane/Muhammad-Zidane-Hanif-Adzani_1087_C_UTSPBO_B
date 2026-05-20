@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "KuisPBO20": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
